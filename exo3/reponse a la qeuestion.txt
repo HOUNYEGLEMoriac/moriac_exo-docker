@@ -1,0 +1,3 @@
+une seule image a été télécharger 
+les trois conteneurs web1,web2,web3 sont actif
+cette observation demontre qu'une image peut avoir plusieur container

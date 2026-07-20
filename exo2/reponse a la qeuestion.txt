@@ -1,0 +1,2 @@
+Non, le fichier n'est pas prresent
+parceque Chaque conteneur possède son propre système de fichiers éphémère et test_mode_interactif est un nouveau conteneur 
